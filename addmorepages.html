@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Home">
+</head>
+
+<body>
+    <div class="topnav">
+        <a href="#One">About-Me</a>
+        <a href="#contact">Gallery</a>
+        <a href="#about">Contact-Us</a>
+    </div><br>
+
+    <span class="border trans" style="font-size: 40px;">
+        <center>Welcome all to this website</center>
+    </span><br>
+    </section>
+    <h2>
+        <center>pizza</center>
+    </h2>
+
+    <p>Italian pizza is a beloved culinary masterpiece, originating in Naples and captivating palates worldwide.
+        Its foundation is a simple, high-quality dough made from flour, water, salt, and yeast, often left to ferment
+        slowly.
+        The authentic Neapolitan style is characterized by a thin center, a puffed, slightly charred crust known as the
+        cornicione, and minimal toppings.
+        San Marzano tomatoes and fresh mozzarella di bufala are the traditional, essential ingredients that provide its
+        classic flavor.
+        Cooking in an extremely hot, wood-fired oven for a mere 90 seconds gives it a distinct texture and taste.
+    </p>
+
+    <div class="pimg3">
+        <div class="ptext">
+            <span class="border trans">
+                image two text
+            </span>
+        </div>
+    </div>
+    <br><br><br>
+
+    <section class="section section-dark">
+        All @copyrights reserved by kwame
+    </section>
+
+      <!-- Slide Show -->
+     <section>
+        <img   class="mySlides"  src="mountain-9724688_1280.jpg" style="height: 500px;">
+        <img class="mySlides" src="bird.jpg" style="height: 500px;">
+        <img  class="mySlides" src="sun.png" style="height: 500px;">
+        <img  class="mySlides" src="ball1.jpg" style="height: 500px;">
+     </section>
+     <script>
+        // Automatic Slideshow - change image every 3 seconds
+        var myIndex = 0;
+        carousel();
+
+        function carousel(){
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for(i = 0; i < x.length; i++){
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if(myIndex > x.length) (myIndex = 1)
+            x[myIndex-1].style.display="block";
+            setTimeout(carousel,3000);
+        }
+     </script>
+    
+
+    <style>
+        body,html{
+            height: 100%;
+            margin: 0;
+            font-size: 16px;
+            font-family: 'Courier New', Courier, monospace;
+            font-weight: 400;
+            line-height: 1.8em;
+            color: brown;
+            background-color: aquamarine;
+        }
+
+        .topnav{
+            overflow: hidden;
+            background-color: black;
+        }
+
+        .topnav a{
+            display: inline;
+            color: red;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        .topnav a:hover{
+            background-color: black;
+            
+        }
+
+         .topnab a.active{
+            background-color: green;
+            color: black;
+        }
+
+
+         .topnab a.active{
+            background-color: green;
+            color: black;
+        }
+
+        .ping1,.ping2,.ping3 {
+            position: relative;
+            opacity: 0.70;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+
+        .section{
+            text-align: center;
+            padding: 50px 80px;
+        }
+
+
+        .section-light{
+            background-color: white;
+            color: gray;
+        }
+
+        .section-dark{
+            background-color: black;
+            color: gainsboro;
+        }
+
+
+        
+
+
+    </style>
+
+
+</body>
+
+</html>
